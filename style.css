@@ -1,0 +1,156 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  color: #1b2a41;
+  min-height: 100vh;
+  padding: 20px 12px;
+}
+
+.container {
+  max-width: 460px;
+  margin: 15px auto;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,.10);
+}
+
+header {
+  background: #1b2a41;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+header h1 {
+  font-size: 25px;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 13px;
+  margin-top: 8px;
+  color: #d9dee5;
+}
+
+main {
+  padding: 22px;
+}
+
+.notice {
+  padding: 12px;
+  border-radius: 9px;
+  background: #edf4ff;
+  color: #24456d;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 15px 0 8px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #1b2a41;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .92;
+}
+
+button.secondary {
+  background: #e8edf5;
+  color: #1b2a41;
+}
+
+section {
+  margin-top: 23px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#qrcode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  min-height: 30px;
+}
+
+#qrcode img,
+#qrcode canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+#qrSection p {
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.status {
+  margin-top: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.disclaimer {
+  margin: 20px 0 5px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: #64748b;
+  border-top: 1px solid #e2e8f0;
+}
