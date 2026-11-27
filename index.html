@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1b2a41">
+  <title>LOAN REPAYMENT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>LOAN REPAYMENT</h1>
+      <p>UPI Payment Portal</p>
+    </header>
+
+    <main>
+      <div class="notice">
+        Enter payment details to generate your UPI QR code.
+      </div>
+
+      <label for="customer">Customer Name</label>
+      <input id="customer" type="text" placeholder="Enter customer name">
+
+      <label for="amount">Payment Amount (₹)</label>
+      <input id="amount" type="number" min="1" step="0.01" placeholder="Enter amount">
+
+      <label for="upiId">UPI ID</label>
+      <input id="upiId" type="text" placeholder="example@upi" autocomplete="off">
+
+      <button id="generateBtn">Generate Payment QR</button>
+
+      <section id="qrSection" class="hidden">
+        <h2>Scan & Pay</h2>
+        <div id="qrcode"></div>
+
+        <p>Customer: <strong id="displayCustomer">-</strong></p>
+        <p>Amount: <strong id="displayAmount">-</strong></p>
+        <p>UPI ID: <strong id="displayUpi">-</strong></p>
+
+        <button id="payBtn" class="secondary">Open UPI App</button>
+        <button id="downloadQrBtn" class="secondary">Download QR</button>
+        <button id="copyLinkBtn" class="secondary">Copy Payment Link</button>
+      </section>
+
+      <section id="utrSection" class="hidden">
+        <h2>Submit Payment UTR</h2>
+        <label for="utrInput">12-digit UTR Number</label>
+        <input id="utrInput" type="text" maxlength="12"
+          inputmode="numeric" placeholder="Enter 12-digit UTR">
+        <button id="submitUtrBtn">Submit UTR</button>
+        <p id="utrMessage" class="status"></p>
+      </section>
+
+      <p class="disclaimer">
+        UTR submission does not confirm payment. Payment must be
+        independently verified before marking it as paid.
+      </p>
+    </main>
+
+    <footer>LOAN REPAYMENT | UPI Payment Portal</footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
